@@ -25,7 +25,7 @@ export default function ClosingCTA() {
           <div className="mt-7 flex items-center justify-center gap-3 flex-wrap">
             <LaunchDemo label="Launch live demo →" />
             <Link href="/historical" className="btn">Browse historical recalls</Link>
-            <a href="https://github.com/roshaninfordham/reflexagent" target="_blank" className="btn">Source on GitHub</a>
+            <a href="https://github.com/roshanoss/reflexagent" target="_blank" className="btn">Source on GitHub</a>
           </div>
           <div className="mt-6 text-[10px] text-slate-light">
             MIT licensed · Open source · Every reference traceable to a primary FDA / EMA / PubMed source
