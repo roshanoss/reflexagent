@@ -25,10 +25,10 @@ log = logging.getLogger(__name__)
 
 CITED_DIR = Path(__file__).resolve().parent.parent.parent.parent / "docs" / "cited"
 GITHUB_RAW_BASE = (
-    "https://raw.githubusercontent.com/roshaninfordham/reflexagent/main/docs/cited"
+    "https://raw.githubusercontent.com/roshanoss/reflexagent/main/docs/cited"
 )
 GITHUB_BLOB_BASE = (
-    "https://github.com/roshaninfordham/reflexagent/blob/main/docs/cited"
+    "https://github.com/roshanoss/reflexagent/blob/main/docs/cited"
 )
 
 SENSO_BASE = "https://apiv2.senso.ai/api/v1"
