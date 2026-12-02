@@ -32,7 +32,7 @@ function fmtCents(c: number) { return c < 100 ? `${c.toFixed(2)}¢` : `$${(c/100
 function fmtDur(s: number) { const h = Math.floor(s/3600); const m = Math.floor((s%3600)/60); return h ? `${h}h ${m}m` : `${m}m`; }
 
 const CTA_HREF: Record<string, string> = {
-  'Open cited.md': 'https://github.com/roshaninfordham/reflexagent/blob/main/cited.md',
+  'Open cited.md': 'https://github.com/roshanoss/reflexagent/blob/main/cited.md',
   'Try Premium': '/premium',
   'Book a pilot': 'mailto:rsusny@gmail.com?subject=Reflex%20Hospital%20pilot',
   'Contact sales': 'mailto:rsusny@gmail.com?subject=Reflex%20Pharma%20engagement',
@@ -355,7 +355,7 @@ export default function PricingPage() {
         </p>
         <div className="mt-6 flex items-center justify-center gap-3 flex-wrap">
           <a
-            href="https://github.com/roshaninfordham/reflexagent/blob/main/cited.md"
+            href="https://github.com/roshanoss/reflexagent/blob/main/cited.md"
             target="_blank"
             className="btn"
           >
