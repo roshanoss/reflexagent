@@ -34,7 +34,7 @@ export default function HomePage() {
           <Link href="/premium"    className="text-ice hover:text-teal-glow hidden sm:inline">Premium</Link>
           <Link href="/pricing"    className="text-ice hover:text-teal-glow hidden sm:inline">Pricing</Link>
           <a href="/docs/pitch/deck.html" target="_blank" className="text-ice hover:text-teal-glow hidden md:inline">Deck</a>
-          <a href="https://github.com/roshaninfordham/reflexagent" target="_blank" className="text-slate-light hover:text-ice hidden sm:inline">GitHub</a>
+          <a href="https://github.com/roshanoss/reflexagent" target="_blank" className="text-slate-light hover:text-ice hidden sm:inline">GitHub</a>
           <ThemeToggle />
           <LaunchDemo label="Launch demo →" className="text-xs" />
         </nav>
@@ -62,7 +62,7 @@ export default function HomePage() {
             <LaunchDemo label="Launch live demo →" />
             <a href="/docs/pitch/deck.html" target="_blank" className="btn">3-min pitch deck</a>
             <Link href="/historical" className="btn">Replay a famous past recall</Link>
-            <a href="https://github.com/roshaninfordham/reflexagent" target="_blank" className="btn">Source on GitHub</a>
+            <a href="https://github.com/roshanoss/reflexagent" target="_blank" className="btn">Source on GitHub</a>
           </div>
         </div>
         <div className="lg:col-span-2">
@@ -117,7 +117,7 @@ export default function HomePage() {
         <span>
           <Link href="/pricing" className="hover:text-teal-glow">Pricing & live cost telemetry</Link>{' · '}
           <a href="/docs/pitch/deck.html" target="_blank" className="hover:text-teal-glow">3-min pitch deck</a>{' · '}
-          <a href="https://github.com/roshaninfordham/reflexagent" target="_blank" className="hover:text-teal-glow">GitHub</a>
+          <a href="https://github.com/roshanoss/reflexagent" target="_blank" className="hover:text-teal-glow">GitHub</a>
         </span>
       </footer>
     </main>
